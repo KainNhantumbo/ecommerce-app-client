@@ -8,10 +8,14 @@
     "defaults",
     "not IE 11"
   ],
+  "engines": {
+    "node": ">=v26.14.0",
+    "npm": ">=11.21.3"
+  },
   "author": {
     "name": "Kain Nhantumbo",
     "email": "nhantumbok@gmail.com",
-    "portfolio": "https://codenut-dev.vercel.app",
+    "portfolio": "https://ubelloch.vercel.app",
     "github": "https://github.com/KainNhantumbo",
     "linkedin": "https://www.linkedin.com/in/kain-nhantumbo?locale=en_US"
   },
